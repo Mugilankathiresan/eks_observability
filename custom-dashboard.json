@@ -1,0 +1,15 @@
+{
+  "title": "EKS Observability Dashboard",
+  "panels": [
+    { "type": "graph", "title": "CPU Usage" },
+    { "type": "graph", "title": "Memory Usage" },
+    { "type": "graph", "title": "Pod Restarts" },
+    { "type": "graph", "title": "Network I/O" },
+    { "type": "graph", "title": "Disk I/O" },
+    { "type": "graph", "title": "Node CPU Utilization" },
+    { "type": "graph", "title": "Node Memory Utilization" },
+    { "type": "graph", "title": "Cluster API Server Latency" },
+    { "type": "graph", "title": "Request Rate (HTTP)" },
+    { "type": "graph", "title": "Error Rate (HTTP)" }
+  ]
+}
